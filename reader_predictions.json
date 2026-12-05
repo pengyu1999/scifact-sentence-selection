@@ -1,0 +1,332 @@
+[
+  {
+    "id": "Q42139",
+    "label": "SUPPORT",
+    "cites": [
+      "C"
+    ]
+  },
+  {
+    "id": "Q71114",
+    "label": "CONTRADICT",
+    "cites": [
+      "A"
+    ]
+  },
+  {
+    "id": "Q19961",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q55644",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q93983",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q92865",
+    "label": "CONTRADICT",
+    "cites": [
+      "A"
+    ]
+  },
+  {
+    "id": "Q76532",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q62182",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q29847",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q36637",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q45546",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q87942",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q69541",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q51686",
+    "label": "SUPPORT",
+    "cites": [
+      "B"
+    ]
+  },
+  {
+    "id": "Q50386",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q81368",
+    "label": "SUPPORT",
+    "cites": [
+      "C"
+    ]
+  },
+  {
+    "id": "Q93829",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q31655",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q75510",
+    "label": "CONTRADICT",
+    "cites": [
+      "B"
+    ]
+  },
+  {
+    "id": "Q50668",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q36803",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q95772",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q52067",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q13068",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q60866",
+    "label": "CONTRADICT",
+    "cites": [
+      "C"
+    ]
+  },
+  {
+    "id": "Q45106",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q19131",
+    "label": "SUPPORT",
+    "cites": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "Q17710",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q62775",
+    "label": "SUPPORT",
+    "cites": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "Q93012",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q21824",
+    "label": "CONTRADICT",
+    "cites": [
+      "C"
+    ]
+  },
+  {
+    "id": "Q77563",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q77277",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q98375",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q13033",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q27779",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q56317",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q18950",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q97306",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q87224",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q35753",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q94527",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q40121",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q10212",
+    "label": "CONTRADICT",
+    "cites": [
+      "B"
+    ]
+  },
+  {
+    "id": "Q35740",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q78700",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q73014",
+    "label": "CONTRADICT",
+    "cites": [
+      "C"
+    ]
+  },
+  {
+    "id": "Q60935",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q34298",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q48588",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q78877",
+    "label": "SUPPORT",
+    "cites": [
+      "C"
+    ]
+  },
+  {
+    "id": "Q93959",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q81268",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q45055",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q72491",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q19507",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q81750",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q77353",
+    "label": "CONTRADICT",
+    "cites": [
+      "C"
+    ]
+  },
+  {
+    "id": "Q25485",
+    "label": "INSUFFICIENT",
+    "cites": []
+  },
+  {
+    "id": "Q95638",
+    "label": "INSUFFICIENT",
+    "cites": []
+  }
+]
